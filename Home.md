@@ -8,6 +8,6 @@ The player controls the snake object on the plane. The snake has a fixed length,
 2. Avoid colliding with the obstacle "="
 3. Eat the food "@" using the snake head ">" to gain the snake length "*"
 
-#Game Interface
+# Game Interface
 ![img1]<https://github.com/Alvin101210282/Pass-Task-4.1-Snakegame/blob/master/Capture.PNG>
 ![img2]<https://github.com/Alvin101210282/Pass-Task-4.1-Snakegame/blob/master/Capture2.PNG>
