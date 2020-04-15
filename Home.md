@@ -10,4 +10,7 @@ The player controls the snake object on the plane. The snake has a fixed length,
 
 # Game Interface
 ![img1](https://github.com/Alvin101210282/Pass-Task-4.1-Snakegame/blob/master/Capture.PNG)
+Interface during the gameplay
+
 ![img2](https://github.com/Alvin101210282/Pass-Task-4.1-Snakegame/blob/master/Capture2.PNG)
+Interface when player lose
