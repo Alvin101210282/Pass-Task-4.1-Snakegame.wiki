@@ -12,3 +12,7 @@ Interface during the gameplay
 
 ![img2](https://github.com/Alvin101210282/Pass-Task-4.1-Snakegame/blob/master/Capture2.PNG)
 Interface when player loses
+
+# Functional issues discovered
+
+# Changes made to the file
