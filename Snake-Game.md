@@ -1,5 +1,5 @@
 # Introduction to game
-The player controls the snake object on the plane. The snake has a fixed length, the body follows the head when the player moves the snake. The snake gains its length when it eats food. The game ends when the snake runs into the obstacle.
+The player controls the snake object on a plane. The snake has a fixed length, the body follows the head when the player moves the snake. The snake gains length when it eats food. The game ends when the snake runs into the obstacle.
 
 # Instruction
 1. Move the snake using arrow keys.
@@ -16,5 +16,6 @@ Interface when player loses
 # Functional issues discovered
 * The program shuts down before displaying the Game Over text along with high score on certain computers. To fix this, a simple readline() was added, so that the program will wait for user input before closing.
 
-# Changes made to the file
+# Changelog
+### 15 April 2020
 * Added more comments to explain each line of code clearer.
