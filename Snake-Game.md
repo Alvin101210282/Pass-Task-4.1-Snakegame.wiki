@@ -17,5 +17,7 @@ Interface when player loses
 * The program shuts down before displaying the Game Over text along with high score on certain computers. To fix this, a simple readline() was added, so that the program will wait for user input before closing.
 
 # Changelog
-### 15 April 2020
+All important changes done to the source code will be documented here.
+
+## 15 April 2020
 * Added more comments to explain each line of code clearer.
