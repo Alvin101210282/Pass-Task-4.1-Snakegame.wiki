@@ -19,5 +19,8 @@ Interface when player loses
 # Changelog
 All important changes done to the source code will be documented here.
 
+## 22 April 2020
+* Implemented Borlands Inspired Coding style to make the codes easier to read.
+
 ## 15 April 2020
 * Added more comments to explain each line of code clearer.
