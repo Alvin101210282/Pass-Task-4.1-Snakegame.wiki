@@ -25,7 +25,7 @@ All important changes done to the source code will be documented here.
 * Scoreboard at the top of the program, when the program starts running
 * Winning requirement of the game; to achieve a snake length of 15
 * Records the score of the user in a plain text file
-* Background music with a wave file.
+* Background music with a wav file.
 
 ### Changed
 * Food relocation rate had been slowed down to 12000 milliseconds.
