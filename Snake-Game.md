@@ -25,11 +25,14 @@ All important changes done to the source code will be documented here.
 * Scoreboard at the top of the program, when the program starts running
 * Winning requirement of the game; to achieve a snake length of 15
 * Records the score of the user in a plain text file
+* Background music with a wave file.
 
 ### Changed
 * Food relocation rate had been slowed down to 12000 milliseconds.
-* The end game text display in game was relocated to the middle.
+* The end game text display in-game was relocated to the middle.
 * Pause the screen and only exit after the player presses the Enter key.
+* Initial obstacles to spawn randomly.
+* Length of the snake to 3 "*".
 
 ## 22 April 2020
 ### Changed
