@@ -25,6 +25,8 @@ All important changes done to the source code will be documented here.
 * Winning requirement of the game; to achieve a snake length of 15
 * Records the score of the user in a plain text file
 
+### Changed
+
 ## 22 April 2020
 ### Changed
 * Fixed the codes so they follow Borlands Inspired Coding style.
