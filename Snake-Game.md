@@ -27,6 +27,9 @@ All important changes done to the source code will be documented here.
 * Records the score of the user in a plain text file
 
 ### Changed
+* Food relocation rate had been slowed down to 12000 milliseconds.
+* The end game text display in game was relocated to the middle.
+* Pause the screen and only exit after the player presses the Enter key.
 
 ## 22 April 2020
 ### Changed
