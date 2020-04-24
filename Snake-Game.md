@@ -37,7 +37,7 @@ All important changes done to the source code will be documented here.
 ## 22 April 2020
 ### Changed
 * Fixed the codes so they follow Borlands Inspired Coding style.
-* Grouped the codes that draw the snake into a function.
+* Grouped the codes that draw the symbols into a function.
 
 ## 15 April 2020
 ### Added
